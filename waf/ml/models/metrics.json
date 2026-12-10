@@ -1,0 +1,98 @@
+{
+  "version": "v20261211-023543",
+  "trained_at": 1796938543.1428785,
+  "algorithm": "TF-IDF character n-grams (2-5) + Logistic Regression (multi-class)",
+  "classes": [
+    "benign",
+    "cmdi",
+    "lfi",
+    "sqli",
+    "ssrf",
+    "ssti",
+    "xss"
+  ],
+  "train_samples": 12320,
+  "test_samples": 3080,
+  "base_samples": 15400,
+  "learned_samples": 0,
+  "features": 67989,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "macro_f1": 1.0,
+  "false_positive_rate": 0.0,
+  "binary_confusion": {
+    "tp": 1680,
+    "fp": 0,
+    "tn": 1400,
+    "fn": 0
+  },
+  "confusion_matrix": [
+    [
+      1400,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      280,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      280,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      280,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      280,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      280,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      280
+    ]
+  ],
+  "train_seconds": 5.0,
+  "sklearn_version": "1.9.1"
+}

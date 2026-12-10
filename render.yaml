@@ -1,0 +1,13 @@
+# One-click deploy on Render (render.com): New + > Blueprint > pick this repo
+services:
+  - type: web
+    name: aegiswaf
+    runtime: docker
+    plan: free
+    envVars:
+      - key: UPSTREAM_URL          # public address of YOUR website, e.g. https://my-site.onrender.com
+        sync: false
+      - key: WAF_ADMIN_PASSWORD    # dashboard password (choose a strong one)
+        sync: false
+      - key: WAF_SECRET_KEY
+        generateValue: true

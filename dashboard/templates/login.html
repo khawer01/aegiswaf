@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AegisWAF · Sign in</title>
+<link rel="stylesheet" href="{{ prefix }}/static/app.css">
+</head><body class="login-body">
+<canvas id="bg"></canvas>
+<form class="login-card" method="post">
+  <div class="login-logo">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36e2c4"/><stop offset="1" stop-color="#7c6cff"/></linearGradient></defs>
+      <path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 5-5"/></svg>
+  </div>
+  <h1>Aegis<span>WAF</span></h1>
+  <p class="muted">AI-Powered Web Application Firewall</p>
+  {% if error %}<div class="login-err">{{ error }}</div>{% endif %}
+  <label>Username</label><input name="username" autocomplete="username" autofocus required>
+  <label>Password</label><input name="password" type="password" autocomplete="current-password" required>
+  <button class="btn btn-primary btn-block">Sign in to Security Console</button>
+  <p class="muted small">Default: admin / admin123 (change with WAF_ADMIN_PASSWORD)</p>
+</form>
+<script>
+const c=document.getElementById('bg'),x=c.getContext('2d');let W,H,pts=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight;pts=Array.from({length:70},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4}))}
+function f(){x.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.fillStyle='rgba(54,226,196,.6)';x.fillRect(p.x,p.y,2,2)}
+for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){x.strokeStyle=`rgba(124,108,255,${.18*(1-d/130)})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}requestAnimationFrame(f)}
+addEventListener('resize',rs);rs();f();
+</script>
+</body></html>

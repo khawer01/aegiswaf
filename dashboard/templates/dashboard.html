@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AegisWAF · Security Console</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3z' fill='%2336e2c4'/></svg>">
+<link rel="stylesheet" href="{{ prefix }}/static/app.css">
+<script>window.PREFIX = "{{ prefix }}";</script>
+</head><body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="url(#gb)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36e2c4"/><stop offset="1" stop-color="#7c6cff"/></linearGradient></defs>
+        <path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 5-5"/></svg>
+      <div><b>Aegis<span>WAF</span></b><small>AI Firewall Console</small></div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="row"><span class="muted">Protecting</span></div>
+      <div class="mono small" id="sf-upstream" style="word-break:break-all;color:#cfd8e6">—</div>
+      <div class="row" style="margin-top:8px"><span class="muted">Uptime</span><span id="sf-uptime">—</span></div>
+      <div class="row"><span class="muted">AI model</span><span id="sf-ai">—</span></div>
+      <a class="btn btn-ghost btn-sm btn-block" style="margin-top:10px" href="{{ prefix }}/logout">Sign out</a>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div><h2 id="page-title">Overview</h2><div class="sub" id="page-sub"></div></div>
+      <div class="spacer"></div>
+      <div class="live"><span class="dot" id="live-dot"></span><span id="live-txt">Live</span></div>
+      <div class="modes" id="modes">
+        <button data-mode="block">🛡 Block</button><button data-mode="monitor">👁 Monitor</button><button data-mode="off">⏻ Off</button>
+      </div>
+    </header>
+    <main class="content" id="content"></main>
+  </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer"></aside>
+<div class="toast-wrap" id="toasts"></div>
+<div class="chart-tip hidden" id="tip"></div>
+<script src="{{ prefix }}/static/charts.js"></script>
+<script src="{{ prefix }}/static/app.js"></script>
+</body></html>

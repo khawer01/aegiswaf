@@ -1,0 +1,196 @@
+{
+  "summary": {
+    "rules": {
+      "detected": 99,
+      "attacks": 109,
+      "detection_rate": 90.8,
+      "false_positives": 0,
+      "benign": 78,
+      "false_positive_rate": 0.0,
+      "by_category": {
+        "cmdi": {
+          "detected": 13,
+          "total": 15
+        },
+        "crlf": {
+          "detected": 1,
+          "total": 1
+        },
+        "lfi": {
+          "detected": 14,
+          "total": 15
+        },
+        "recon": {
+          "detected": 4,
+          "total": 4
+        },
+        "scanner": {
+          "detected": 4,
+          "total": 4
+        },
+        "sqli": {
+          "detected": 25,
+          "total": 27
+        },
+        "ssrf": {
+          "detected": 10,
+          "total": 10
+        },
+        "ssti": {
+          "detected": 8,
+          "total": 9
+        },
+        "xss": {
+          "detected": 20,
+          "total": 24
+        }
+      }
+    },
+    "ai": {
+      "detected": 99,
+      "attacks": 109,
+      "detection_rate": 90.8,
+      "false_positives": 0,
+      "benign": 78,
+      "false_positive_rate": 0.0,
+      "by_category": {
+        "cmdi": {
+          "detected": 15,
+          "total": 15
+        },
+        "crlf": {
+          "detected": 0,
+          "total": 1
+        },
+        "lfi": {
+          "detected": 15,
+          "total": 15
+        },
+        "recon": {
+          "detected": 2,
+          "total": 4
+        },
+        "scanner": {
+          "detected": 0,
+          "total": 4
+        },
+        "sqli": {
+          "detected": 25,
+          "total": 27
+        },
+        "ssrf": {
+          "detected": 10,
+          "total": 10
+        },
+        "ssti": {
+          "detected": 8,
+          "total": 9
+        },
+        "xss": {
+          "detected": 24,
+          "total": 24
+        }
+      }
+    },
+    "hybrid": {
+      "detected": 109,
+      "attacks": 109,
+      "detection_rate": 100.0,
+      "false_positives": 0,
+      "benign": 78,
+      "false_positive_rate": 0.0,
+      "by_category": {
+        "cmdi": {
+          "detected": 15,
+          "total": 15
+        },
+        "crlf": {
+          "detected": 1,
+          "total": 1
+        },
+        "lfi": {
+          "detected": 15,
+          "total": 15
+        },
+        "recon": {
+          "detected": 4,
+          "total": 4
+        },
+        "scanner": {
+          "detected": 4,
+          "total": 4
+        },
+        "sqli": {
+          "detected": 27,
+          "total": 27
+        },
+        "ssrf": {
+          "detected": 10,
+          "total": 10
+        },
+        "ssti": {
+          "detected": 9,
+          "total": 9
+        },
+        "xss": {
+          "detected": 24,
+          "total": 24
+        }
+      }
+    },
+    "original": {
+      "detected": 71,
+      "attacks": 109,
+      "detection_rate": 65.1,
+      "false_positives": 20,
+      "benign": 78,
+      "false_positive_rate": 25.6,
+      "by_category": {
+        "cmdi": {
+          "detected": 2,
+          "total": 15
+        },
+        "crlf": {
+          "detected": 1,
+          "total": 1
+        },
+        "lfi": {
+          "detected": 6,
+          "total": 15
+        },
+        "recon": {
+          "detected": 1,
+          "total": 4
+        },
+        "scanner": {
+          "detected": 1,
+          "total": 4
+        },
+        "sqli": {
+          "detected": 22,
+          "total": 27
+        },
+        "ssrf": {
+          "detected": 7,
+          "total": 10
+        },
+        "ssti": {
+          "detected": 7,
+          "total": 9
+        },
+        "xss": {
+          "detected": 24,
+          "total": 24
+        }
+      }
+    }
+  },
+  "names": {
+    "rules": "Signature rules only",
+    "ai": "AI model only",
+    "hybrid": "AegisWAF (rules + AI)",
+    "original": "Original WAFinity signatures"
+  },
+  "attacks": 109,
+  "benign": 78
+}
